@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rough Squad: rundenbasierter Taktik-Shooter für iPhone, iPad und Mac</title>
+<meta name="description" content="Plane jeden Schritt deiner Söldner und sieh zu, wie beide Seiten gleichzeitig handeln. 30 Missionen, 7 Söldner, Offline-Kampagne und Gefechte mit Freunden.">
+<link rel="canonical" href="https://alehano.github.io/rough_squad/de/">
+<link rel="alternate" hreflang="en" href="https://alehano.github.io/rough_squad/">
+<link rel="alternate" hreflang="es" href="https://alehano.github.io/rough_squad/es/">
+<link rel="alternate" hreflang="pt" href="https://alehano.github.io/rough_squad/pt/">
+<link rel="alternate" hreflang="fr" href="https://alehano.github.io/rough_squad/fr/">
+<link rel="alternate" hreflang="de" href="https://alehano.github.io/rough_squad/de/">
+<link rel="alternate" hreflang="ru" href="https://alehano.github.io/rough_squad/ru/">
+<link rel="alternate" hreflang="x-default" href="https://alehano.github.io/rough_squad/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rough Squad">
+<meta property="og:title" content="Rough Squad: rundenbasierter Taktik-Shooter für iPhone, iPad und Mac">
+<meta property="og:description" content="Plane jeden Schritt deiner Söldner und sieh zu, wie beide Seiten gleichzeitig handeln. 30 Missionen, 7 Söldner, Offline-Kampagne und Gefechte mit Freunden.">
+<meta property="og:url" content="https://alehano.github.io/rough_squad/de/">
+<meta property="og:image" content="https://alehano.github.io/rough_squad/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b2733">
+<link rel="icon" href="../img/icon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="preload" href="../fonts/russo-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["VideoGame", "MobileApplication"], "name": "Rough Squad", "url": "https://alehano.github.io/rough_squad/de/", "description": "Plane jeden Schritt deiner Söldner und sieh zu, wie beide Seiten gleichzeitig handeln. 30 Missionen, 7 Söldner, Offline-Kampagne und Gefechte mit Freunden.", "image": "https://alehano.github.io/rough_squad/img/share.jpg", "inLanguage": ["en", "es", "pt", "fr", "de", "ru"], "genre": ["Turn-based tactics", "Strategy"], "gamePlatform": ["iPhone", "iPad", "Mac"], "operatingSystem": "iOS, iPadOS, macOS", "applicationCategory": "GameApplication", "playMode": ["SinglePlayer", "MultiPlayer"], "author": {"@type": "Person", "name": "Alex Halpin"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist Rough Squad rundenbasiert oder in Echtzeit?", "acceptedAnswer": {"@type": "Answer", "text": "Rundenbasiert mit gleichzeitigen Zügen. Du gibst in Ruhe Befehle, dann führen beide Seiten sie im selben Moment aus."}}, {"@type": "Question", "name": "Kann ich offline spielen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Kampagne, Training und Gefechte gegen Bots brauchen keine Verbindung. Nur Online-Spiele brauchen sie."}}, {"@type": "Question", "name": "Gibt es Werbung oder Käufe?", "acceptedAnswer": {"@type": "Answer", "text": "Zurzeit nicht. Es gibt keine Werbung und im Spiel nichts zu kaufen."}}, {"@type": "Question", "name": "Auf welchen Geräten läuft es?", "acceptedAnswer": {"@type": "Answer", "text": "iPhone, iPad und Mac. Ihr könnt auch zwischen ihnen zusammen spielen, wenn beide dieselbe Version haben."}}, {"@type": "Question", "name": "Welche Sprachen gibt es?", "acceptedAnswer": {"@type": "Answer", "text": "Deutsch, Englisch, Spanisch, Portugiesisch, Französisch und Russisch."}}]}]}</script>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<a class="brand" href="../de/"><img src="../img/icon-64.png" width="40" height="40" alt="">Rough Squad</a>
+<nav aria-label="Rough Squad"><a href="#campaigns">Kampagnen</a><a href="#squad">Trupp</a><a href="#questions">Fragen</a></nav>
+</div>
+</header>
+<main>
+<section class="hero">
+<img src="../img/hero.webp" width="1536" height="1024" alt="" fetchpriority=high>
+<div class="wrap">
+<h1>Rundentaktik, bei der alle gleichzeitig handeln</h1>
+<p class="lead">Plane für drei Söldner und sieh, wessen Plan hält.</p>
+<div class="acts"><a class="btn" href="#turn">Einen Zug ansehen</a></div>
+<p class="soon">Bald für iPhone, iPad und Mac</p>
+</div>
+</section>
+<section class="turn" id="turn">
+<div class="wrap">
+<h2>Der Gegner plant auch</h2>
+<p class="lead">Zeichne einen Weg, füge eine Granate, einen Blick um die Ecke oder ein Verbandspäckchen hinzu. Die Befehle laufen auf beiden Seiten in denselben Sekunden ab.</p>
+<div class="stage">
+<video id="v" src="../img/turn.mp4" poster="../img/turn.webp" width="1280" height="590" muted playsinline preload="none" controls aria-label="Ein geplanter Zug in Rough Squad: der Weg eines Söldners auf dem Schlachtfeld"></video>
+<button class="btn go" id="go" type="button" data-again="Noch einmal" hidden>LOS</button>
+</div>
+</div>
+</section>
+<section class="camp" id="campaigns">
+<div class="wrap"><h2>30 Missionen an drei gefährlichen Orten</h2></div>
+<ol class="maps"><li><img src="../img/map-1.webp" width="1200" height="800" alt="Die Insel" loading=lazy><div><h3>Die Insel</h3><p>Flüsse im Dschungel und eine Stadt voller Ärger.</p></div></li><li><img src="../img/map-2.webp" width="1200" height="800" alt="Der Norden" loading=lazy><div><h3>Der Norden</h3><p>Schnee, Eis und Wachen, an denen du vorbeischleichst.</p></div></li><li><img src="../img/map-3.webp" width="1200" height="800" alt="Die Wüste" loading=lazy><div><h3>Die Wüste</h3><p>Sandstürme, Mörser und ein Boss namens Varga.</p></div></li></ol>
+</section>
+<section class="squad" id="squad">
+<div class="wrap"><h2>Sieben Söldner, drei Plätze im Trupp</h2></div>
+<ul class="line" tabindex="0" aria-label="Trupp"><li><img src="../img/merc-trooper.webp" width="460" height="832" alt="Rook" loading=lazy><h3>Rook</h3><p>Kämpfer</p></li><li><img src="../img/merc-vixen.webp" width="460" height="990" alt="Vixen" loading=lazy><h3>Vixen</h3><p>Assassinin</p></li><li><img src="../img/merc-doc.webp" width="460" height="908" alt="Doc" loading=lazy><h3>Doc</h3><p>Sanitäter</p></li><li><img src="../img/merc-brick.webp" width="460" height="656" alt="Brick" loading=lazy><h3>Brick</h3><p>Tank</p></li><li><img src="../img/merc-ghost.webp" width="460" height="838" alt="Ghost" loading=lazy><h3>Ghost</h3><p>Scharfschütze</p></li><li><img src="../img/merc-tito.webp" width="460" height="660" alt="Tito" loading=lazy><h3>Tito</h3><p>Artillerie</p></li><li><img src="../img/merc-sarge.webp" width="460" height="768" alt="Sarge" loading=lazy><h3>Sarge</h3><p>Kontrolle</p></li></ul>
+</section>
+<section class="foes">
+<div class="wrap"><h2>Jeder Gegner hat eine Schwachstelle</h2>
+<ul><li><img src="../img/foe-marksman.webp" width="440" height="663" alt="Scharfschütze" loading=lazy><div><h3>Scharfschütze</h3><p>Die rote Linie zeigt sein Ziel. Geh um sie herum.</p></div></li><li><img src="../img/foe-shieldman.webp" width="440" height="692" alt="Schildträger" loading=lazy><div><h3>Schildträger</h3><p>Er dreht sich langsam. Schick jemanden zur Seite.</p></div></li><li><img src="../img/foe-mortar.webp" width="440" height="629" alt="Mörser" loading=lazy><div><h3>Mörser</h3><p>Raus aus den Kreisen, dann nah heran.</p></div></li><li><img src="../img/foe-juggernaut.webp" width="440" height="585" alt="Juggernaut" loading=lazy><div><h3>Juggernaut</h3><p>Nur vorne ist er gepanzert.</p></div></li></ul></div>
+</section>
+<section class="friend">
+<div class="wrap"><div><h2>Sechs Ziffern und dein Freund ist dabei</h2><p class="lead">Erstelle ein Spiel, schicke den Code und finde heraus, wer besser plant. Oder wähle ein offenes Spiel aus der Liste. Ohne Konto. Kampagne und 3-gegen-3-Gefechte gegen Bots laufen offline.</p></div><div class="phone"><img src="../img/online-de.webp" width="1200" height="552" alt="Der Bildschirm zum Spielen mit einem Freund über einen sechsstelligen Code" loading=lazy></div></div>
+</section>
+<section class="faq" id="questions">
+<div class="wrap"><h2>Bevor du anheuerst</h2><div><details><summary>Ist Rough Squad rundenbasiert oder in Echtzeit?</summary><p>Rundenbasiert mit gleichzeitigen Zügen. Du gibst in Ruhe Befehle, dann führen beide Seiten sie im selben Moment aus.</p></details><details><summary>Kann ich offline spielen?</summary><p>Ja. Kampagne, Training und Gefechte gegen Bots brauchen keine Verbindung. Nur Online-Spiele brauchen sie.</p></details><details><summary>Gibt es Werbung oder Käufe?</summary><p>Zurzeit nicht. Es gibt keine Werbung und im Spiel nichts zu kaufen.</p></details><details><summary>Auf welchen Geräten läuft es?</summary><p>iPhone, iPad und Mac. Ihr könnt auch zwischen ihnen zusammen spielen, wenn beide dieselbe Version haben.</p></details><details><summary>Welche Sprachen gibt es?</summary><p>Deutsch, Englisch, Spanisch, Portugiesisch, Französisch und Russisch.</p></details></div></div>
+</section>
+</main>
+<script src="../turn.js" defer></script>
+<footer>
+<div class="wrap">
+<nav class="langs" aria-label="Languages"><a href="../" hreflang="en" lang="en">English</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../pt/" hreflang="pt" lang="pt">Português</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../ru/" hreflang="ru" lang="ru">Русский</a></nav>
+<nav class="legal" aria-label="Rough Squad"><a href="../privacy/">Datenschutz</a><a href="../terms/">Nutzungsbedingungen</a><a href="../support/">Hilfe</a><a href="mailto:alex@halpindev.com">alex@halpindev.com</a></nav>
+<p>© 2026 Alex Halpin</p>
+</div>
+</footer>
+</body>
+</html>

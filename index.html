@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rough Squad: turn-based tactical shooter for iPhone, iPad and Mac</title>
+<meta name="description" content="Plan every move of your mercenaries, press GO and watch both sides act at once. 30 missions, 7 mercs, offline campaign and online battles with a friend.">
+<link rel="canonical" href="https://alehano.github.io/rough_squad/">
+<link rel="alternate" hreflang="en" href="https://alehano.github.io/rough_squad/">
+<link rel="alternate" hreflang="es" href="https://alehano.github.io/rough_squad/es/">
+<link rel="alternate" hreflang="pt" href="https://alehano.github.io/rough_squad/pt/">
+<link rel="alternate" hreflang="fr" href="https://alehano.github.io/rough_squad/fr/">
+<link rel="alternate" hreflang="de" href="https://alehano.github.io/rough_squad/de/">
+<link rel="alternate" hreflang="ru" href="https://alehano.github.io/rough_squad/ru/">
+<link rel="alternate" hreflang="x-default" href="https://alehano.github.io/rough_squad/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rough Squad">
+<meta property="og:title" content="Rough Squad: turn-based tactical shooter for iPhone, iPad and Mac">
+<meta property="og:description" content="Plan every move of your mercenaries, press GO and watch both sides act at once. 30 missions, 7 mercs, offline campaign and online battles with a friend.">
+<meta property="og:url" content="https://alehano.github.io/rough_squad/">
+<meta property="og:image" content="https://alehano.github.io/rough_squad/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b2733">
+<link rel="icon" href="img/icon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/russo-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["VideoGame", "MobileApplication"], "name": "Rough Squad", "url": "https://alehano.github.io/rough_squad/", "description": "Plan every move of your mercenaries, press GO and watch both sides act at once. 30 missions, 7 mercs, offline campaign and online battles with a friend.", "image": "https://alehano.github.io/rough_squad/img/share.jpg", "inLanguage": ["en", "es", "pt", "fr", "de", "ru"], "genre": ["Turn-based tactics", "Strategy"], "gamePlatform": ["iPhone", "iPad", "Mac"], "operatingSystem": "iOS, iPadOS, macOS", "applicationCategory": "GameApplication", "playMode": ["SinglePlayer", "MultiPlayer"], "author": {"@type": "Person", "name": "Alex Halpin"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Rough Squad turn-based or real-time?", "acceptedAnswer": {"@type": "Answer", "text": "Turn-based, with simultaneous turns. You give orders without a hurry, then both sides carry them out at the same moment."}}, {"@type": "Question", "name": "Can I play offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The campaign, the training and battles against bots need no connection. Only online games do."}}, {"@type": "Question", "name": "Are there ads or in-app purchases?", "acceptedAnswer": {"@type": "Answer", "text": "Not at the moment. There are no ads and nothing to buy inside the game."}}, {"@type": "Question", "name": "Which devices does it run on?", "acceptedAnswer": {"@type": "Answer", "text": "iPhone, iPad and Mac. You can play with a friend across them if both have the same version."}}, {"@type": "Question", "name": "Which languages are there?", "acceptedAnswer": {"@type": "Answer", "text": "English, Spanish, Portuguese, French, German and Russian."}}]}]}</script>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<a class="brand" href="./"><img src="img/icon-64.png" width="40" height="40" alt="">Rough Squad</a>
+<nav aria-label="Rough Squad"><a href="#campaigns">Campaigns</a><a href="#squad">Squad</a><a href="#questions">Questions</a></nav>
+</div>
+</header>
+<main>
+<section class="hero">
+<img src="img/hero.webp" width="1536" height="1024" alt="" fetchpriority=high>
+<div class="wrap">
+<h1>Turn-based tactics where everyone moves at once</h1>
+<p class="lead">Plan for three mercenaries, press GO and see whose plan holds.</p>
+<div class="acts"><a class="btn" href="#turn">Watch one turn</a></div>
+<p class="soon">Coming soon to iPhone, iPad and Mac</p>
+</div>
+</section>
+<section class="turn" id="turn">
+<div class="wrap">
+<h2>The enemy is planning too</h2>
+<p class="lead">Draw a path, add a grenade, a look around the corner or a medkit. Orders run in a row, on both sides, in the same seconds.</p>
+<div class="stage">
+<video id="v" src="img/turn.mp4" poster="img/turn.webp" width="1280" height="590" muted playsinline preload="none" controls aria-label="A planned turn in Rough Squad: the path of a mercenary drawn on the battlefield"></video>
+<button class="btn go" id="go" type="button" data-again="Again" hidden>GO</button>
+</div>
+</div>
+</section>
+<section class="camp" id="campaigns">
+<div class="wrap"><h2>30 missions, three places to get shot at</h2></div>
+<ol class="maps"><li><img src="img/map-1.webp" width="1200" height="800" alt="The Island" loading=lazy><div><h3>The Island</h3><p>Jungle rivers and a town full of trouble.</p></div></li><li><img src="img/map-2.webp" width="1200" height="800" alt="The North" loading=lazy><div><h3>The North</h3><p>Snow, ice and guards you can sneak past.</p></div></li><li><img src="img/map-3.webp" width="1200" height="800" alt="The Desert" loading=lazy><div><h3>The Desert</h3><p>Sandstorms, mortars and a boss called Varga.</p></div></li></ol>
+</section>
+<section class="squad" id="squad">
+<div class="wrap"><h2>Seven mercs, three places in the squad</h2></div>
+<ul class="line" tabindex="0" aria-label="Squad"><li><img src="img/merc-trooper.webp" width="460" height="832" alt="Rook" loading=lazy><h3>Rook</h3><p>Fighter</p></li><li><img src="img/merc-vixen.webp" width="460" height="990" alt="Vixen" loading=lazy><h3>Vixen</h3><p>Assassin</p></li><li><img src="img/merc-doc.webp" width="460" height="908" alt="Doc" loading=lazy><h3>Doc</h3><p>Support</p></li><li><img src="img/merc-brick.webp" width="460" height="656" alt="Brick" loading=lazy><h3>Brick</h3><p>Tank</p></li><li><img src="img/merc-ghost.webp" width="460" height="838" alt="Ghost" loading=lazy><h3>Ghost</h3><p>Sniper</p></li><li><img src="img/merc-tito.webp" width="460" height="660" alt="Tito" loading=lazy><h3>Tito</h3><p>Artillery</p></li><li><img src="img/merc-sarge.webp" width="460" height="768" alt="Sarge" loading=lazy><h3>Sarge</h3><p>Controller</p></li></ul>
+</section>
+<section class="foes">
+<div class="wrap"><h2>Every enemy has a weak side</h2>
+<ul><li><img src="img/foe-marksman.webp" width="440" height="663" alt="Marksman" loading=lazy><div><h3>Marksman</h3><p>The red line shows his aim. Go around it.</p></div></li><li><img src="img/foe-shieldman.webp" width="440" height="692" alt="Shieldman" loading=lazy><div><h3>Shieldman</h3><p>He turns slowly. Send somebody around.</p></div></li><li><img src="img/foe-mortar.webp" width="440" height="629" alt="Mortar" loading=lazy><div><h3>Mortar</h3><p>Leave the circles, then get close.</p></div></li><li><img src="img/foe-juggernaut.webp" width="440" height="585" alt="Juggernaut" loading=lazy><div><h3>Juggernaut</h3><p>Only the front is armoured.</p></div></li></ul></div>
+</section>
+<section class="friend">
+<div class="wrap"><div><h2>Six digits and your friend is in</h2><p class="lead">Create a game, send the code and find out who plans better. Or pick an open game from the list. No account. Alone, the campaign and 3v3 battles against bots work offline.</p></div><div class="phone"><img src="img/online-en.webp" width="1200" height="552" alt="The screen for playing with a friend by a six-digit code" loading=lazy></div></div>
+</section>
+<section class="faq" id="questions">
+<div class="wrap"><h2>Before you enlist</h2><div><details><summary>Is Rough Squad turn-based or real-time?</summary><p>Turn-based, with simultaneous turns. You give orders without a hurry, then both sides carry them out at the same moment.</p></details><details><summary>Can I play offline?</summary><p>Yes. The campaign, the training and battles against bots need no connection. Only online games do.</p></details><details><summary>Are there ads or in-app purchases?</summary><p>Not at the moment. There are no ads and nothing to buy inside the game.</p></details><details><summary>Which devices does it run on?</summary><p>iPhone, iPad and Mac. You can play with a friend across them if both have the same version.</p></details><details><summary>Which languages are there?</summary><p>English, Spanish, Portuguese, French, German and Russian.</p></details></div></div>
+</section>
+</main>
+<script src="turn.js" defer></script>
+<footer>
+<div class="wrap">
+<nav class="langs" aria-label="Languages"><a href="" hreflang="en" lang="en">English</a><a href="es/" hreflang="es" lang="es">Español</a><a href="pt/" hreflang="pt" lang="pt">Português</a><a href="fr/" hreflang="fr" lang="fr">Français</a><a href="de/" hreflang="de" lang="de">Deutsch</a><a href="ru/" hreflang="ru" lang="ru">Русский</a></nav>
+<nav class="legal" aria-label="Rough Squad"><a href="privacy/">Privacy policy</a><a href="terms/">Terms of use</a><a href="support/">Support</a><a href="mailto:alex@halpindev.com">alex@halpindev.com</a></nav>
+<p>© 2026 Alex Halpin</p>
+</div>
+</footer>
+</body>
+</html>

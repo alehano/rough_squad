@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rough Squad: пошаговый тактический шутер для iPhone, iPad и Mac</title>
+<meta name="description" content="Продумайте каждый шаг наёмников и смотрите, как обе стороны действуют одновременно. 30 миссий, 7 бойцов, кампания без интернета и бои с другом по сети.">
+<link rel="canonical" href="https://alehano.github.io/rough_squad/ru/">
+<link rel="alternate" hreflang="en" href="https://alehano.github.io/rough_squad/">
+<link rel="alternate" hreflang="es" href="https://alehano.github.io/rough_squad/es/">
+<link rel="alternate" hreflang="pt" href="https://alehano.github.io/rough_squad/pt/">
+<link rel="alternate" hreflang="fr" href="https://alehano.github.io/rough_squad/fr/">
+<link rel="alternate" hreflang="de" href="https://alehano.github.io/rough_squad/de/">
+<link rel="alternate" hreflang="ru" href="https://alehano.github.io/rough_squad/ru/">
+<link rel="alternate" hreflang="x-default" href="https://alehano.github.io/rough_squad/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rough Squad">
+<meta property="og:title" content="Rough Squad: пошаговый тактический шутер для iPhone, iPad и Mac">
+<meta property="og:description" content="Продумайте каждый шаг наёмников и смотрите, как обе стороны действуют одновременно. 30 миссий, 7 бойцов, кампания без интернета и бои с другом по сети.">
+<meta property="og:url" content="https://alehano.github.io/rough_squad/ru/">
+<meta property="og:image" content="https://alehano.github.io/rough_squad/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b2733">
+<link rel="icon" href="../img/icon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="preload" href="../fonts/russo-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["VideoGame", "MobileApplication"], "name": "Rough Squad", "url": "https://alehano.github.io/rough_squad/ru/", "description": "Продумайте каждый шаг наёмников и смотрите, как обе стороны действуют одновременно. 30 миссий, 7 бойцов, кампания без интернета и бои с другом по сети.", "image": "https://alehano.github.io/rough_squad/img/share.jpg", "inLanguage": ["en", "es", "pt", "fr", "de", "ru"], "genre": ["Turn-based tactics", "Strategy"], "gamePlatform": ["iPhone", "iPad", "Mac"], "operatingSystem": "iOS, iPadOS, macOS", "applicationCategory": "GameApplication", "playMode": ["SinglePlayer", "MultiPlayer"], "author": {"@type": "Person", "name": "Alex Halpin"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Rough Squad пошаговая или в реальном времени?", "acceptedAnswer": {"@type": "Answer", "text": "Пошаговая, но ходы одновременные. Вы спокойно отдаёте приказы, а потом обе стороны выполняют их в один и тот же момент."}}, {"@type": "Question", "name": "Можно ли играть без интернета?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Кампания, обучение и бои с ботами работают без сети. Она нужна только для игры онлайн."}}, {"@type": "Question", "name": "Есть ли реклама и покупки?", "acceptedAnswer": {"@type": "Answer", "text": "Сейчас нет. В игре нет рекламы и нечего покупать."}}, {"@type": "Question", "name": "На каких устройствах работает игра?", "acceptedAnswer": {"@type": "Answer", "text": "На iPhone, iPad и Mac. С другом можно играть и между ними, если у обоих одна версия."}}, {"@type": "Question", "name": "Какие языки есть в игре?", "acceptedAnswer": {"@type": "Answer", "text": "Русский, английский, испанский, португальский, французский и немецкий."}}]}]}</script>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<a class="brand" href="../ru/"><img src="../img/icon-64.png" width="40" height="40" alt="">Rough Squad</a>
+<nav aria-label="Rough Squad"><a href="#campaigns">Кампании</a><a href="#squad">Отряд</a><a href="#questions">Вопросы</a></nav>
+</div>
+</header>
+<main>
+<section class="hero">
+<img src="../img/hero.webp" width="1536" height="1024" alt="" fetchpriority=high>
+<div class="wrap">
+<h1>Пошаговая тактика, где все ходят одновременно</h1>
+<p class="lead">Составьте план для трёх наёмников и проверьте, чей план выдержит.</p>
+<div class="acts"><a class="btn" href="#turn">Посмотреть один ход</a></div>
+<p class="soon">Скоро на iPhone, iPad и Mac</p>
+</div>
+</section>
+<section class="turn" id="turn">
+<div class="wrap">
+<h2>Враг тоже строит планы</h2>
+<p class="lead">Нарисуйте путь, добавьте гранату, взгляд за угол или аптечку. Приказы идут подряд, у обеих сторон, в одни и те же секунды.</p>
+<div class="stage">
+<video id="v" src="../img/turn.mp4" poster="../img/turn.webp" width="1280" height="590" muted playsinline preload="none" controls aria-label="Ход в Rough Squad: на поле боя нарисован путь бойца"></video>
+<button class="btn go" id="go" type="button" data-again="Ещё раз" hidden>ВПЕРЁД</button>
+</div>
+</div>
+</section>
+<section class="camp" id="campaigns">
+<div class="wrap"><h2>30 миссий в трёх опасных местах</h2></div>
+<ol class="maps"><li><img src="../img/map-1.webp" width="1200" height="800" alt="Остров" loading=lazy><div><h3>Остров</h3><p>Реки в джунглях и город, где вам не рады.</p></div></li><li><img src="../img/map-2.webp" width="1200" height="800" alt="Север" loading=lazy><div><h3>Север</h3><p>Снег, лёд и часовые, мимо которых можно прокрасться.</p></div></li><li><img src="../img/map-3.webp" width="1200" height="800" alt="Пустыня" loading=lazy><div><h3>Пустыня</h3><p>Песчаные бури, миномёты и босс по имени Варга.</p></div></li></ol>
+</section>
+<section class="squad" id="squad">
+<div class="wrap"><h2>Семь наёмников на три места в отряде</h2></div>
+<ul class="line" tabindex="0" aria-label="Отряд"><li><img src="../img/merc-trooper.webp" width="460" height="832" alt="Rook" loading=lazy><h3>Rook</h3><p>Боец</p></li><li><img src="../img/merc-vixen.webp" width="460" height="990" alt="Vixen" loading=lazy><h3>Vixen</h3><p>Ассасин</p></li><li><img src="../img/merc-doc.webp" width="460" height="908" alt="Doc" loading=lazy><h3>Doc</h3><p>Поддержка</p></li><li><img src="../img/merc-brick.webp" width="460" height="656" alt="Brick" loading=lazy><h3>Brick</h3><p>Танк</p></li><li><img src="../img/merc-ghost.webp" width="460" height="838" alt="Ghost" loading=lazy><h3>Ghost</h3><p>Снайпер</p></li><li><img src="../img/merc-tito.webp" width="460" height="660" alt="Tito" loading=lazy><h3>Tito</h3><p>Артиллерия</p></li><li><img src="../img/merc-sarge.webp" width="460" height="768" alt="Sarge" loading=lazy><h3>Sarge</h3><p>Контроль</p></li></ul>
+</section>
+<section class="foes">
+<div class="wrap"><h2>У каждого врага есть слабое место</h2>
+<ul><li><img src="../img/foe-marksman.webp" width="440" height="663" alt="Снайпер" loading=lazy><div><h3>Снайпер</h3><p>Красная линия показывает прицел. Обойдите её.</p></div></li><li><img src="../img/foe-shieldman.webp" width="440" height="692" alt="Щитоносец" loading=lazy><div><h3>Щитоносец</h3><p>Медленно поворачивается. Зайдите сбоку.</p></div></li><li><img src="../img/foe-mortar.webp" width="440" height="629" alt="Миномётчик" loading=lazy><div><h3>Миномётчик</h3><p>Выйдите из кругов и подберитесь ближе.</p></div></li><li><img src="../img/foe-juggernaut.webp" width="440" height="585" alt="Джаггернаут" loading=lazy><div><h3>Джаггернаут</h3><p>Броня только спереди.</p></div></li></ul></div>
+</section>
+<section class="friend">
+<div class="wrap"><div><h2>Шесть цифр, и друг уже в игре</h2><p class="lead">Создайте игру, отправьте код и выясните, кто планирует лучше. Или выберите открытую игру из списка. Аккаунт не нужен. Кампания и бои 3 на 3 с ботами работают без интернета.</p></div><div class="phone"><img src="../img/online-ru.webp" width="1200" height="552" alt="Экран игры с другом по коду из шести цифр" loading=lazy></div></div>
+</section>
+<section class="faq" id="questions">
+<div class="wrap"><h2>Перед вступлением в отряд</h2><div><details><summary>Rough Squad пошаговая или в реальном времени?</summary><p>Пошаговая, но ходы одновременные. Вы спокойно отдаёте приказы, а потом обе стороны выполняют их в один и тот же момент.</p></details><details><summary>Можно ли играть без интернета?</summary><p>Да. Кампания, обучение и бои с ботами работают без сети. Она нужна только для игры онлайн.</p></details><details><summary>Есть ли реклама и покупки?</summary><p>Сейчас нет. В игре нет рекламы и нечего покупать.</p></details><details><summary>На каких устройствах работает игра?</summary><p>На iPhone, iPad и Mac. С другом можно играть и между ними, если у обоих одна версия.</p></details><details><summary>Какие языки есть в игре?</summary><p>Русский, английский, испанский, португальский, французский и немецкий.</p></details></div></div>
+</section>
+</main>
+<script src="../turn.js" defer></script>
+<footer>
+<div class="wrap">
+<nav class="langs" aria-label="Languages"><a href="../" hreflang="en" lang="en">English</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../pt/" hreflang="pt" lang="pt">Português</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../ru/" hreflang="ru" lang="ru">Русский</a></nav>
+<nav class="legal" aria-label="Rough Squad"><a href="../privacy/">Конфиденциальность</a><a href="../terms/">Условия использования</a><a href="../support/">Поддержка</a><a href="mailto:alex@halpindev.com">alex@halpindev.com</a></nav>
+<p>© 2026 Alex Halpin</p>
+</div>
+</footer>
+</body>
+</html>
